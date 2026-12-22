@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="FUELMAP illustration: a globe with fuel price location pins">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#29323c"/><stop offset="1" stop-color="#485563"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+
+<g fill="none" stroke="rgba(255,255,255,.2)" stroke-width="2">
+<circle cx="600" cy="360" r="250"/>
+<ellipse cx="600" cy="360" rx="250" ry="90"/><ellipse cx="600" cy="360" rx="250" ry="170"/>
+<ellipse cx="600" cy="360" rx="90" ry="250"/><ellipse cx="600" cy="360" rx="170" ry="250"/>
+<line x1="600" y1="110" x2="600" y2="610"/><line x1="350" y1="360" x2="850" y2="360"/>
+</g>
+<circle cx="600" cy="360" r="250" fill="rgba(255,251,0,.05)"/>
+<g transform="translate(470 300) scale(1)"><path d="M0,0 C-18,-26 -26,-38 -26,-52 a26,26 0 1 1 52,0 c0,14 -8,26 -26,52z" fill="#fffb00"/><circle cx="0" cy="-52" r="10" fill="#29323c"/></g><g transform="translate(690 250) scale(0.8)"><path d="M0,0 C-18,-26 -26,-38 -26,-52 a26,26 0 1 1 52,0 c0,14 -8,26 -26,52z" fill="#fffb00"/><circle cx="0" cy="-52" r="10" fill="#29323c"/></g><g transform="translate(740 420) scale(1)"><path d="M0,0 C-18,-26 -26,-38 -26,-52 a26,26 0 1 1 52,0 c0,14 -8,26 -26,52z" fill="#fffb00"/><circle cx="0" cy="-52" r="10" fill="#29323c"/></g><g transform="translate(560 470) scale(0.7)"><path d="M0,0 C-18,-26 -26,-38 -26,-52 a26,26 0 1 1 52,0 c0,14 -8,26 -26,52z" fill="#fffb00"/><circle cx="0" cy="-52" r="10" fill="#29323c"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" text-anchor="middle">
+<g><rect x="300" y="650" width="170" height="56" rx="28" fill="none" stroke="#fffb00" stroke-width="2"/><text x="385" y="688" fill="#fffb00">PETROL</text></g>
+<g><rect x="515" y="650" width="170" height="56" rx="28" fill="none" stroke="#fffb00" stroke-width="2"/><text x="600" y="688" fill="#fffb00">DIESEL</text></g>
+<g><rect x="730" y="650" width="170" height="56" rx="28" fill="none" stroke="#fffb00" stroke-width="2"/><text x="815" y="688" fill="#fffb00">LPG</text></g>
+<text x="600" y="790" font-size="64" fill="#ffffff" letter-spacing="8">FUELMAP</text>
+<text x="600" y="840" font-size="26" font-weight="400" fill="rgba(255,255,255,.75)" letter-spacing="2">GLOBAL FUEL PRICES &#183; LOCAL CURRENCY &amp; USD</text>
+</g></svg>

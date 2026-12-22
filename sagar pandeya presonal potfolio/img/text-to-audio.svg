@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Text-to-Audio Generator illustration: a text document turning into sound waves">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#29323c"/><stop offset="1" stop-color="#485563"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+
+<rect x="150" y="190" width="330" height="440" rx="24" fill="#ffffff" opacity=".95"/>
+<g fill="#29323c"><rect x="200" y="250" width="230" height="16" rx="8"/><rect x="200" y="300" width="200" height="16" rx="8" opacity=".6"/><rect x="200" y="350" width="230" height="16" rx="8" opacity=".6"/><rect x="200" y="400" width="150" height="16" rx="8" opacity=".6"/><rect x="200" y="450" width="215" height="16" rx="8" opacity=".6"/><rect x="200" y="500" width="120" height="16" rx="8" opacity=".6"/></g>
+<g fill="none" stroke="#fffb00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M510 410 H600"/><path d="M570 375 L605 410 L570 445"/></g>
+<rect x="640" y="380" width="16" height="60" rx="8" fill="#fffb00" opacity="0.5"/><rect x="674" y="350" width="16" height="120" rx="8" fill="#fffb00" opacity="0.7"/><rect x="708" y="315" width="16" height="190" rx="8" fill="#fffb00" opacity="1"/><rect x="742" y="355" width="16" height="110" rx="8" fill="#fffb00" opacity="0.8"/><rect x="776" y="335" width="16" height="150" rx="8" fill="#fffb00" opacity="0.9"/><rect x="810" y="375" width="16" height="70" rx="8" fill="#fffb00" opacity="0.55"/><rect x="844" y="390" width="16" height="40" rx="8" fill="#fffb00" opacity="0.4"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="760" font-size="52" fill="#ffffff" letter-spacing="4">TEXT-TO-AUDIO</text>
+<text x="600" y="815" font-size="26" font-weight="400" fill="rgba(255,255,255,.75)" letter-spacing="2">MULTI-LANGUAGE &#183; CLEAN INTERFACE</text></g></svg>
